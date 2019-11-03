@@ -4,6 +4,9 @@
 <p><b>Curso:</b>2019-2020</p>
 
 <div>
-      <img src="https://i2.bssl.es/highmotor/2012/01/ImagGen.jpg" alt="Buscaminas"> 
+      <img src="Buscaminas-Base-1920-GitHub/Wiki/Buscaminas.PNG"> 
 </div>
+
+<h1>Contenidos de la Wiki del buscaminas:</h1>
+* 
 
