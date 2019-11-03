@@ -8,5 +8,7 @@
 </div>
 
 <h1>Contenidos de la Wiki del buscaminas:</h1>
-* [https://github.com/apascualc01/Buscaminas-Base-1920-GitHub/wiki/Manual-de-usuario](Manual de usuario)
+<lu>
+<li><a href="https://github.com/apascualc01/Buscaminas-Base-1920-GitHub/wiki/Manual-de-usuario">Manual de Usuario</a></li>
+</lu>
 
