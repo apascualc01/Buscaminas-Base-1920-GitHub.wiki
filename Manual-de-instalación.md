@@ -8,4 +8,6 @@
 
 <h2>Instalación del programa</h2>
 
-1. Para empezar necesitamos descargarlo, puedes hacerlo <a href="">aqui</a>. 
+1. Para empezar necesitamos descargarlo, puedes hacerlo <a href="https://github.com/apascualc01/Buscaminas-Base-1920-GitHub/tree/master/Jar">aqui</a>.
+
+2. Una vez descargado el archivo .exe lo ejecutamos.
