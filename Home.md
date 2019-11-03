@@ -11,7 +11,7 @@
 <lu>
 <li><a href="https://github.com/apascualc01/Buscaminas-Base-1920-GitHub/wiki/Manual-de-usuario">Manual de Usuario</a></li>
 
-<li><a href="https://github.com/apascualc01/Buscaminas-Base-1920-GitHub/wiki/Manual-de-instalacion">Manual de Instalación</a></li>
+<li><a href="https://github.com/apascualc01/Buscaminas-Base-1920-GitHub/wiki/Manual-de-instalaci%C3%B3n">Manual de Instalación</a></li>
 
 <li><a href="https://github.com/apascualc01/Buscaminas-Base-1920-GitHub/wiki/Mejoras-propuestas">Mejoras propuestas</a></li>
 
