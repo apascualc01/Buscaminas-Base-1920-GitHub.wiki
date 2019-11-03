@@ -1,10 +1,9 @@
-# Buscaminas de Alejandro Pascual Clemente
-* **Fecha:**03/11/2019
-* **Curso:**2018-2019
+<h1>Buscaminas  Alejandro Pascual Clemente</h1>
+<hr/>
+<p><b>Fecha:</b>03/Noviembre/2019</p>
+<p><b>Curso:</b>2019-2020</p>
 
-
-![Buscaminas](https://drive.google.com/open?id=162VSGWjBDnuTClVyo5QNjgV8iIsuzbdY)
-
-# Contenidos de la Wiki del buscaminas:
-<p>Esto es una prueba html</p>
+<div>
+      <img src="https://i2.bssl.es/highmotor/2012/01/ImagGen.jpg" alt="Buscaminas"> 
+</div>
 
