@@ -4,7 +4,7 @@
 <p><b>Curso:</b>2019-2020</p>
 
 <div>
-      <img src="Buscaminas-Base-1920-GitHub/Wiki/Buscaminas.PNG"> 
+      <img src="https://raw.githubusercontent.com/apascualc01/Buscaminas-Base-1920-GitHub/master/Wiki/Buscaminas.PNG"> 
 </div>
 
 <h1>Contenidos de la Wiki del buscaminas:</h1>
